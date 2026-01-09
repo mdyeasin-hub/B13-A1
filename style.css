@@ -22,23 +22,24 @@ padding: 0 20px;
 }
 
 
+
 .nav-btn button{
-    width: 164px;
-    height: 44px;
-    background-color: #30B868;
-    border: none;
-    border-radius: 4px;
-    color: white;
-    font-weight: 700;
-    cursor: pointer;
-    box-shadow: 20px #000000;
+
+    background: #2aa66a;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  color: white;
+  
+  display: block;          
+  align-items: center;           
+  gap: 10px;                    
+  cursor: pointer;
+  transition: background 0.3s;
 }
 
 
-.nav-btn button:hover{
-    background-color:  #53c080;
+
+.nav-btn button:hover {
+  background: #3ccf91;
 }
-
-
-
-
